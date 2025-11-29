@@ -1,0 +1,81 @@
+.carousel-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  font-family: "Great Vibes", cursive; /* elegant cursive font */
+  text-align: center;
+}
+
+.carousel-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel-slide.active {
+  opacity: 1;
+  z-index: 2;
+}
+
+/* Overlay for readability */
+.carousel-slide .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* slightly lighter for transparent feel */
+  z-index: 1;
+}
+
+.slide-text {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  color: #ffd700; /* golden text */
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  line-height: 1.8;
+  letter-spacing: 0.5px;
+  font-family: "Great Vibes", cursive;
+  font-style: italic;
+  text-align: center;
+
+  /* Half-transparent background */
+  background: rgba(0, 0, 0, 0.5); /* 50% transparency */
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+
+  padding: 1rem 2rem; /* padding for desktop */
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+  animation: fadeIn 1s ease forwards;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .slide-text {
+    max-width: 90%; /* allow text to take most of screen */
+    padding: 0.75rem 1.25rem; /* smaller padding */
+    font-size: clamp(1.2rem, 4vw, 2rem); /* smaller text */
+    background: rgba(0, 0, 0, 0.45); /* slightly lighter to show more image */
+  }
+}
+
+@media (max-width: 480px) {
+  .slide-text {
+    font-size: clamp(1rem, 4vw, 1.5rem);
+    padding: 0.5rem 1rem;
+    background: rgba(0, 0, 0, 0.4); /* more transparent for small screens */
+  }
+}
+

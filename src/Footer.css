@@ -1,0 +1,21 @@
+.carousel-footer {
+  position: relative; /* stays below content */
+  z-index: 2;
+  width: 100%;
+  text-align: center;
+  padding: 1rem 0;
+  color: rgba(255, 215, 0, 0.8); /* golden with slight transparency */
+  font-family: "Great Vibes", cursive; /* elegant cursive font */
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5); /* subtle glow */
+  background: transparent; /* shows carousel background */
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .carousel-footer {
+    font-size: 1rem;
+    padding: 0.75rem 0;
+  }
+}

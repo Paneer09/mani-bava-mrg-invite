@@ -1,0 +1,160 @@
+/* Venue Section */
+.venue-section {
+  width: 100%;
+  padding: 60px 5%;
+  background: linear-gradient(120deg, #1a0828, #2b0f3f, #120617);
+  box-sizing: border-box;
+}
+
+/* Main Title */
+.main-title {
+  text-align: center;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  color: #f7d774;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 50px;
+  letter-spacing: 1px;
+}
+
+/* Cards Wrapper */
+.cards-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* Card */
+.venue-card {
+  background: #8B5E3C; /* premium brown */
+  backdrop-filter: none;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.4);
+  transform: translateY(40px);
+  opacity: 0;
+  transition: all 0.8s ease;
+}
+
+/* Show card animation */
+.venue-card.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Card hover effect */
+.venue-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* Image */
+.image-box {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.venue-card:hover .image-box img {
+  transform: scale(1.08);
+}
+
+/* Content */
+.venue-content {
+  padding: 22px 20px 28px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(120deg, #6f3f24, #8b5e3c); /* rich chocolate brown */
+  border-radius: 0 0 22px 22px;
+}
+
+/* Title */
+.venue-content h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #f7d774;
+  font-family: "Playfair Display", serif;
+}
+
+/* Description */
+.description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #e9e9e9;
+  margin-bottom: 14px;
+}
+
+/* Time */
+.time {
+  display: block;
+  font-weight: bold;
+  margin: 10px 0 6px;
+  color: #ffd700;
+}
+
+/* Location */
+.location {
+  font-size: 0.9rem;
+  color: #dddddd;
+  margin-bottom: 16px;
+  background: none;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.4);
+}
+
+/* Button */
+.venue-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #ffd700, #ffb800);
+  color: #000;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 26px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.venue-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 215, 0, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .venue-section {
+    padding: 50px 6%;
+  }
+
+  .image-box {
+    height: 180px;
+  }
+
+  .venue-content h2 {
+    font-size: 1.2rem;
+  }
+
+  .description {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .venue-content {
+    padding: 16px 14px 22px;
+  }
+
+  .venue-content h2 {
+    font-size: 1.1rem;
+  }
+
+  .description {
+    font-size: 0.85rem;
+  }
+}

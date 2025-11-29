@@ -1,0 +1,64 @@
+
+/* IMPORT PREMIUM FONT */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap');
+
+/* Full section background */
+.quote-carousel-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Elegant dark luxury background */
+  background: linear-gradient(135deg, #1a1a1a, #2c1b10, #0f0f0f);
+}
+
+/* Premium transparent glass card */
+.quote-overlay {
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(14px);
+  padding: 55px 45px;
+  border-radius: 26px;
+  width: 90%;
+  max-width: 800px;
+  text-align: center;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Container */
+.quote-container {
+  position: relative;
+}
+
+/* Quote symbol */
+.quote-mark {
+  font-size: 3.8rem;
+  color: #d4af37;
+  font-weight: 700;
+}
+
+/* Quote text */
+.quote-text {
+  font-size: 1.6rem;
+  line-height: 2;
+  color: #f5ecff;
+  margin: 25px 0;
+  font-family: "Playfair Display", "Georgia", serif;
+  letter-spacing: 0.5px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .quote-text {
+    font-size: 1.2rem;
+  }
+
+  .quote-overlay {
+    padding: 32px 22px;
+  }
+
+  .quote-mark {
+    font-size: 3rem;
+  }
+}

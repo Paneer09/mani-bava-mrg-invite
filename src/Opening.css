@@ -1,0 +1,101 @@
+/* Full-page hero section */
+.opening-page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  background-image: url('https://media.istockphoto.com/id/2168707868/photo/indian-couple-holding-hand-close-up-in-wedding-ceremony.jpg?s=612x612&w=0&k=20&c=ZIz18bUyWZaJwmiKs9CbxPhanXR7rbvsEpIrECNMvKo=');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  font-family: 'Georgia', serif;
+  padding: 20px;
+  box-sizing: border-box;
+  box-shadow: inset 0 0 0 1000px rgba(0,0,0,0.4);
+  flex-direction: column;
+}
+
+/* Content container */
+.opening-content {
+  width: 100%;
+  max-width: 900px;
+  padding: 0 14px; /* Prevents text cutoff on sides */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Names */
+.cursive {
+  font-family: 'Playfair Display', serif;
+  /* Prevent cutoff + stay on one line + auto scale */
+  font-size: clamp(1.4rem, 7vw, 3.8rem);
+  color: #ffd700;
+  text-align: center;
+  line-height: 1.2;
+  margin-bottom: 15px;
+  white-space: nowrap;  /* must stay in one line */
+  overflow: hidden;     /* prevents ugly cutoff */
+  text-overflow: clip;  /* ensures no ellipsis */
+}
+
+/* Marriage & function details */
+.details {
+  font-size: clamp(1rem, 2.5vw, 1.8rem);
+  line-height: 1.8;
+  color: #fff;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+  margin-top: 15px;
+  margin-bottom: 5px; /* space between marriage line and button */
+}
+
+/* Family regards */
+.family-regards {
+  text-align: center;
+  font-size: 1.2rem;
+  line-height: 2;
+  margin-top: 40px;
+  color: #fff;
+  font-family: "Playfair Display", serif;
+  letter-spacing: 0.5px;
+}
+
+/* Button */
+.venue-btn {
+  margin-top: 25px;
+  display: inline-block;
+  background: linear-gradient(135deg, #ffd700, #ffb800);
+  color: #000;
+  padding: 12px 28px;
+  border-radius: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.05rem;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.35);
+  transition: all 0.3s ease;
+   margin-top: 5px;    /* control space above the button */
+  margin-bottom: 15px;
+}
+
+.venue-btn:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5), 0 0 15px rgba(255, 215, 0, 0.6);
+  background: linear-gradient(135deg, #ffde33, #ffbf00);
+}
+
+/* MOBILE FIXES */
+@media (max-width: 600px) {
+  .cursive {
+    font-size: clamp(1.2rem, 7vw, 3rem);
+  }
+}
+
+@media (max-width: 400px) {
+  .cursive {
+    font-size: clamp(1.1rem, 6vw, 2.4rem);
+  }
+} 

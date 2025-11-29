@@ -1,38 +1,75 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body, html {
+  width: 100%;
+  height: 100%;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.page {
   min-height: 100vh;
+  background: #2f2f2f;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.card {
+  width: 340px;
+  height: 600px;
+  background-image: url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9");
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+.content {
+  text-align: center;
+  background: rgba(0,0,0,0.45);
+  padding: 20px;
+  border-radius: 15px;
+  color: #fff;
+  width: 90%;
+}
+
+.content h1 {
+  color: #ffcc66;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.date {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.location {
+  background: #ffcc66;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+.footer {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* ✅ Fully responsive */
+@media (max-width: 400px) {
+  .card {
+    width: 90%;
+    height: 85vh;
   }
 }
